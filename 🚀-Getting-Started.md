@@ -1,5 +1,3 @@
-# 🚀 Getting Started
-
 OpenDeck is designed to be "zero-config." There are no build steps, no `npm install`, and no servers to manage.
 
 ### 🛠️ Installation & Setup
