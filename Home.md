@@ -16,9 +16,9 @@ Unlike traditional "cloud-first" presentation tools, OpenDeck operates on a **pr
 | 🚀 **[Getting Started](Getting-Started)** | Installation, first-run tutorial, and basic navigation. |
 | ✨ **[Core Features](Core-Features)** | Deep dive into inline editing and the design tracks. |
 | 🔒 **[Data & Privacy](Project-Management-&-Privacy)** | Understanding LocalStorage and the `.odeck` format. |
-| 📤 **[Exporting](Exporting-Presentations)** | Detailed guide on PPTX, PDF, and HTML engines. |
+| 📤 **[Exporting](Exporting-Presentations)** | Detailed guide on the HTML engine. |
 | 🛠️ **[Developer Guide](Developer-Guide)** | API architecture and adding custom templates. |
 
 ---
 > [!TIP]
-> **OpenDeck** is open-source under the MIT License. Contributions are welcome!
+> **OpenDeck** is open-source under the AGPLv3 License. Contributions are welcome!
