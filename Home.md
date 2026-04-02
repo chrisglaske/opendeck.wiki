@@ -17,7 +17,7 @@ Unlike traditional "cloud-first" presentation tools, OpenDeck operates on a **pr
 | ✨ **[Core Features](Core-Features)** | Deep dive into inline editing and the design tracks. |
 | 🔒 **[Data & Privacy](Project-Management-&-Privacy)** | Understanding LocalStorage and the `.odeck` format. |
 | 📤 **[Exporting](Exporting-Presentations)** | Detailed guide on the HTML engine. |
-| 🛠️ **[Developer Guide](Developer-Guide)** | API architecture and adding custom templates. |
+| 🛠️ **[Developer Guide](Developer-Guide)** | Architecture and adding custom templates. |
 
 ---
 > [!TIP]
